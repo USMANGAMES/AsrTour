@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Asr Tour — O‘zbekiston va dunyo bo‘ylab unutilmas sayohatlar." />
+  <meta name="theme-color" content="#8f1518" />
+  <link rel="icon" type="image/png" href="asr-tour-logo.png" />
+  <title>Asr Tour — asrlarga tatigulik sayohatlar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="header" id="header">
+    <a class="brand brand-logo" href="#top" aria-label="Asr Tour — на главную"><img src="asr-tour-logo.png" alt="Asr Tour" /></a>
+    <nav class="nav" id="nav" aria-label="Asosiy navigatsiya">
+      <a href="#directions">Направления</a><a href="#about">О нас</a><a href="#reviews">Отзывы</a><a href="#faq">Вопросы</a>
+      <div class="lang-switch" aria-label="Tilni tanlang"><button class="active" type="button" data-lang="uz">UZ</button><button type="button" data-lang="ru">RU</button><button type="button" data-lang="en">EN</button></div>
+    </nav>
+    <a class="header-cta" href="#contact">Подобрать тур <span>↗</span></a>
+    <button class="menu-btn" aria-label="Открыть меню" aria-expanded="false"><i></i><i></i></button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal">Туры из Узбекистана · 2026</p>
+        <h1 class="reveal"><span>Мир ближе,</span><br><em>чем кажется</em></h1>
+        <p class="hero-copy reveal">Продумываем путешествие от первой идеи до возвращения домой. Вам остаётся только выбрать настроение.</p>
+        <div class="hero-actions reveal">
+          <a class="button button-primary" href="#directions">Найти своё путешествие <b>→</b></a>
+          <a class="play-link" href="#about"><span class="play">▶</span><span>Как мы организуем<br>ваш отдых</span></a>
+        </div>
+      </div>
+      <div class="hero-meta reveal">
+        <div><strong>28,4K</strong><small>подписчиков в Instagram</small></div>
+        <div><strong>72</strong><small>публикации о путешествиях</small></div>
+        <div><strong>∞</strong><small>весь мир и Узбекистан</small></div>
+      </div>
+      <div class="scroll-note"><span></span>листайте, чтобы вдохновиться</div>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="section-label reveal"><span>01</span> Почему Asr Tour</div>
+      <div class="intro-grid">
+        <h2 class="reveal">Мы не продаём туры.<br><em>Мы создаём воспоминания.</em></h2>
+        <div class="intro-copy reveal">
+          <p>Asr Tour — агентство выездного и внутреннего туризма. Подбираем путешествия по миру и Узбекистану, берём на себя перелёт, отель, трансфер, страховку и организационные детали.</p>
+          <a class="text-link" href="#contact">Познакомиться с нами <span>↗</span></a>
+        </div>
+      </div>
+      <div class="benefits">
+        <article class="benefit reveal"><span class="icon">✦</span><strong>Личный эксперт</strong><p>Один менеджер ведёт вашу поездку от идеи до возвращения.</p></article>
+        <article class="benefit reveal"><span class="icon">◌</span><strong>Честная цена</strong><p>Показываем полную стоимость без неожиданных доплат.</p></article>
+        <article class="benefit reveal"><span class="icon">⌁</span><strong>Сопровождение</strong><p>Остаёмся на связи до вылета и во время путешествия.</p></article>
+        <article class="benefit reveal"><span class="icon">✓</span><strong>Всё включено</strong><p>Билеты, отели, трансфер, страховка и виза — в одних руках.</p></article>
+      </div>
+    </section>
+
+    <section class="destinations section" id="directions">
+      <div class="dest-head">
+        <div><div class="section-label light reveal"><span>02</span> Куда отправимся</div><h2 class="reveal">Выберите своё<br><em>настроение</em></h2></div>
+        <div class="filters reveal" role="tablist"><button class="active" data-filter="all">Все</button><button data-filter="sea">Море</button><button data-filter="city">Города</button><button data-filter="nature">Природа</button></div>
+      </div>
+      <div class="cards">
+        <article class="destination-card large reveal" data-category="sea" style="--image:url('https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1400&q=85')"><div class="card-overlay"></div><div class="card-top"><span>Прямой рейс</span><span>вылеты по воскресеньям</span></div><div class="card-bottom"><div><small>Малайзия</small><h3>Остров Лангкави</h3></div><div class="price"><small>от</small><strong>$580</strong></div></div></article>
+        <article class="destination-card reveal" data-category="nature" style="--image:url('photos/asr-6.jpg')"><div class="card-overlay"></div><div class="card-top"><span>Комби-тур</span><span>7 ночей</span></div><div class="card-bottom"><div><small>Турция + Грузия</small><h3>Ризе & Батуми</h3></div><div class="price"><small>от</small><strong>$970</strong></div></div></article>
+        <article class="destination-card reveal" data-category="sea" style="--image:url('https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?auto=format&fit=crop&w=1100&q=85')"><div class="card-overlay"></div><div class="card-top"><span>Лето 2026</span><span>7–8 ночей</span></div><div class="card-bottom"><div><small>Таиланд</small><h3>Солнечный Пхукет</h3></div><div class="price"><small>от</small><strong>7,9 млн</strong></div></div></article>
+        <article class="destination-card reveal" data-category="city" style="--image:url('https://images.unsplash.com/photo-1603912699214-92627f304eb6?auto=format&fit=crop&w=1100&q=85')"><div class="card-overlay"></div><div class="card-top"><span>Оздоровление</span><span>11 ночей</span></div><div class="card-bottom"><div><small>Азербайджан</small><h3>Баку & Нафталан</h3></div><div class="price"><small>от</small><strong>$738</strong></div></div></article>
+        <article class="destination-card large reveal" data-category="city" style="--image:url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1400&q=88')"><div class="card-overlay"></div><div class="card-top"><span>Три страны</span><span>8 ночей</span></div><div class="card-bottom"><div><small>Сингапур · Бали · Малайзия</small><h3>Большое путешествие</h3></div><div class="price"><small>цена</small><strong>$1 170</strong></div></div></article>
+      </div>
+      <div class="dest-foot reveal"><p>Цены указаны за одного человека при двухместном размещении<br>и актуальны на момент публикации предложения.</p><a class="button button-outline" href="https://t.me/asrtour_uz" target="_blank" rel="noopener">Все актуальные туры <b>→</b></a></div>
+    </section>
+
+    <section class="process section">
+      <div class="section-label reveal"><span>03</span> Всё просто</div>
+      <div class="process-title"><h2 class="reveal">От мечты до вылета —<br><em>четыре шага</em></h2><p class="reveal">Берём всю организацию на себя. Вы наслаждаетесь предвкушением.</p></div>
+      <div class="steps">
+        <article class="step reveal"><span>01</span><div class="step-icon">✉</div><h3>Оставляете заявку</h3><p>Расскажите, куда и с кем хотите отправиться.</p></article>
+        <article class="step reveal"><span>02</span><div class="step-icon">⌕</div><h3>Получаете варианты</h3><p>За 30 минут пришлём 3–5 предложений под ваш бюджет.</p></article>
+        <article class="step reveal"><span>03</span><div class="step-icon">◇</div><h3>Выбираете лучшее</h3><p>Бронируем и оформляем все необходимые документы.</p></article>
+        <article class="step reveal"><span>04</span><div class="step-icon">↗</div><h3>Летите отдыхать</h3><p>Мы остаёмся на связи на протяжении путешествия.</p></article>
+      </div>
+    </section>
+
+    <section class="quote-section" id="reviews">
+      <div class="quote-image"></div>
+      <div class="quote-content reveal"><div class="quote-mark">✦</div><blockquote>По Узбекистану или вокруг света — создавайте с нами впечатления, достойные целой эпохи.</blockquote><div class="author"><img src="asr-tour-logo.png" alt="" /><div><strong>Asr Tour</strong><small>Агентство выездного и внутреннего туризма</small></div></div><a class="text-link instagram-link" href="https://www.instagram.com/asr.tour/" target="_blank" rel="noopener">Смотреть Instagram · 28,4 тыс. <span>↗</span></a></div>
+    </section>
+
+    <section class="faq section" id="faq">
+      <div><div class="section-label reveal"><span>04</span> Вопросы и ответы</div><h2 class="reveal">Чтобы всё было<br><em>понятно заранее</em></h2><p class="reveal">Не нашли ответ? Напишите нам в Telegram или Instagram.</p></div>
+      <div class="accordion reveal">
+        <div class="faq-item active"><button><span>Что входит в стоимость тура?</span><i>+</i></button><div class="faq-answer"><p>Обычно в стоимость входят авиабилеты, проживание, трансфер, страховка и выбранный тип питания. Перед оплатой вы получите подробный список без скрытых доплат.</p></div></div>
+        <div class="faq-item"><button><span>Помогаете ли вы с визой?</span><i>+</i></button><div class="faq-answer"><p>Да. Проверим документы, поможем заполнить анкету и сопроводим весь процесс оформления.</p></div></div>
+        <div class="faq-item"><button><span>Можно ли оплатить тур частями?</span><i>+</i></button><div class="faq-answer"><p>Да, для многих направлений доступна поэтапная оплата. Условия зависят от даты вылета и выбранного тура.</p></div></div>
+        <div class="faq-item"><button><span>Что делать, если планы изменятся?</span><i>+</i></button><div class="faq-answer"><p>Сразу свяжитесь с личным менеджером. Мы проверим правила тарифа и предложим перенос или возврат на лучших доступных условиях.</p></div></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-copy reveal"><p class="eyebrow">Ваше путешествие начинается здесь</p><h2>Куда вы хотите<br><em>проснуться завтра?</em></h2><p>Оставьте номер — эксперт Asr Tour свяжется с вами, уточнит пожелания и подберёт подходящие варианты.</p><div class="contact-promise"><span>✓</span> Подбор тура без обязательств</div></div>
+      <form class="lead-form reveal" id="leadForm">
+        <label>Ваше имя<input type="text" name="name" placeholder="Как к вам обращаться?" required /></label>
+        <label>Номер телефона<input type="tel" name="phone" placeholder="+998 __ ___ __ __" required /></label>
+        <label>Куда хотите поехать?<select name="direction"><option value="">Ещё не решили</option><option>Лангкави</option><option>Ризе и Батуми</option><option>Пхукет</option><option>Баку и Нафталан</option><option>Сингапур, Бали и Куала-Лумпур</option></select></label>
+        <button class="button button-white" type="submit">Получить подборку туров <b>→</b></button>
+        <small>Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности</small>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top"><a class="brand footer-brand" href="#top"><img src="asr-tour-logo.png" alt="Asr Tour" /></a><p>Asrlarga tatigulik<br>sayohat taassurotlari.</p><div class="socials"><a href="https://www.instagram.com/asr.tour/" target="_blank" rel="noopener" aria-label="Instagram">ig</a><a href="https://t.me/asrtour_uz" target="_blank" rel="noopener" aria-label="Telegram">tg</a></div></div>
+    <div class="footer-grid"><div><small>Навигация</small><a href="#directions">Направления</a><a href="#about">О компании</a><a href="#reviews">О нас</a><a href="#faq">FAQ</a></div><div><small>Контакты</small><a href="tel:+998331700700">+998 33 170 07 00</a><a href="tel:+998335710571">+998 33 571 05 71</a><span>Узбекистан</span></div><div><small>Мы в сети</small><a href="https://www.instagram.com/asr.tour/" target="_blank" rel="noopener">Instagram · @asr.tour</a><a href="https://t.me/asrtour_uz" target="_blank" rel="noopener">Telegram · @asrtour_uz</a></div></div>
+    <div class="footer-bottom"><span>© 2026 Asr Tour. Все права защищены.</span><a href="#">Политика конфиденциальности</a><a class="to-top" href="#top">Наверх ↑</a></div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"><span>✓</span><div><strong>Заявка принята!</strong><small>Мы скоро свяжемся с вами.</small></div></div>
+  <script src="app.js"></script>
+</body>
+</html>
